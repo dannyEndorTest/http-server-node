@@ -1,0 +1,11 @@
+{
+  "name": "demo-http-server-node",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "http-server-node ./public --path-as-is"
+  },
+  "dependencies": {
+    "http-server-node": "1.0.0"
+  }
+}
